@@ -1,0 +1,12 @@
+book_id,title,author,category,total_copies,available_copies
+B001,Introduction to Algorithms,Thomas H. Cormen,Computer Science,3,3
+B002,Python Crash Course,Eric Matthes,Programming,2,1
+B003,Wings of Fire,A.P.J. Abdul Kalam,Biography,2,2
+B004,The Discovery of India,Jawaharlal Nehru,History,2,2
+B005,Higher Engineering Mathematics,B.S. Grewal,Mathematics,3,3
+B006,Clean Code,Robert C. Martin,Programming,2,2
+B007,Digital Design,M. Morris Mano,Electronics,2,2
+B008,Malgudi Days,R.K. Narayan,Fiction,1,0
+B009,Data Structures Using C,Reema Thareja,Computer Science,2,1
+B010,Atomic Habits,James Clear,Self-Help,2,1
+B011,Introduction to Algorithms,Thomas H. Cormen,Computer Science,1,1
